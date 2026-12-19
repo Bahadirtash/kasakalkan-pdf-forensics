@@ -1,0 +1,22 @@
+name: "KasaKalkan — Proforma PDF Tamper & ISO-13616 IBAN BEC Guard"
+description: "100% Pure Rust proforma invoice PDF revision forensics, ISO-13616 Mod-97 IBAN validator, and BEC homograph wire-fraud check."
+author: "BahaTech Software LLC"
+branding:
+  icon: "lock"
+  color: "orange"
+inputs:
+  iban:
+    description: "Optional IBAN to validate with ISO-13616 Mod-97-10"
+    required: false
+    default: ""
+runs:
+  using: "composite"
+  steps:
+    - name: Run KasaKalkan Forensics Check
+      shell: bash
+      run: |
+        cargo build --release --manifest-path "${{ github.action_path }}/Cargo.toml"
+        BIN="${{ github.action_path }}/target/release/kasakalkan-pdf-forensics"
+        if [ -n "${{ inputs.iban }}" ]; then
+          "$BIN" validate-iban "${{ inputs.iban }}" | tee -a "$GITHUB_STEP_SUMMARY"
+        fi
