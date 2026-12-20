@@ -55,3 +55,17 @@ Browse `kasakalkan-pdf-forensics`'s tool schemas and quality score on [Glama MCP
 ## License
 
 MIT © [BahaTech Software LLC](https://omni.bahatechsoftware.com/)
+
+<!-- BAHATECH-ECOSYSTEM-START -->
+
+## Official Packages, Extensions & Pro License
+
+- **crates.io (100% Pure Rust CLI):** `cargo install kasakalkan-pdf-forensics` — [https://crates.io/crates/kasakalkan-pdf-forensics](https://crates.io/crates/kasakalkan-pdf-forensics)
+- **Glama.ai MCP Directory:** [https://glama.ai/mcp/servers/@Bahadirtash/kasakalkan-pdf-forensics](https://glama.ai/mcp/servers/@Bahadirtash/kasakalkan-pdf-forensics)
+- **Mozilla Firefox Add-on:** [https://addons.mozilla.org/en-US/firefox/addon/kasakalkan-iban-wire-fraud-gua/](https://addons.mozilla.org/en-US/firefox/addon/kasakalkan-iban-wire-fraud-gua/)
+- **Open VSX (Cursor / Windsurf / VSCodium, Verified):** [https://open-vsx.org/extension/bahatech/kasakalkan-iban-bec](https://open-vsx.org/extension/bahatech/kasakalkan-iban-bec)
+- **24/7 x402 v2 / MonetizedMCP Endpoint (Base USDC):** `https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app/mcp`
+- **Interactive Compliance Guide:** [https://omni.bahatechsoftware.com/guides/sepa-iban-mod97-bec-wire-fraud-prevention.html](https://omni.bahatechsoftware.com/guides/sepa-iban-mod97-bec-wire-fraud-prevention.html)
+- **Instant Pro / Master Pass License (Polar.sh — Card / Apple Pay / Google Pay):** [Buy via Polar.sh](https://buy.polar.sh/polar_cl_61JWAghFbu4Do1uI6s8JU2cqsK2lt2JshgEVS23QU0S) • [All 15 Suites Storefront](https://omni.bahatechsoftware.com)
+
+<!-- BAHATECH-ECOSYSTEM-END -->
