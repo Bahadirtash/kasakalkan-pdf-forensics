@@ -9,6 +9,7 @@ description = "100% Rust zero-cloud Proforma PDF Tamper Forensics, ISO-13616 Mod
 authors = ["BahaTech Software LLC <admin@bahatechsoftware.com>"]
 repository = "https://github.com/Bahadirtash/kasakalkan-pdf-forensics"
 homepage = "https://omni.bahatechsoftware.com/kasakalkan-iban-pdf-forensics.html"
+readme = "README.md"
 keywords = ["mcp", "pdf", "forensics", "iban", "security"]
 categories = ["command-line-utilities", "cryptography"]
 
